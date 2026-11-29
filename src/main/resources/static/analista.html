@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <link rel="stylesheet" href="assets/css/panel.css">
+  <title>Panel del analista</title>
+</head>
+<body>
+  <nav id="barra-sesion" class="barra"></nav>
+  <main class="container container-ancho">
+    <h1>Validación y asignación de solicitudes</h1>
+    <p class="panel-ayuda">Valida y clasifica cada solicitud, recházala si está incompleta o asígnala a un responsable.</p>
+    <div class="controles">
+      <div><label for="filtro">Mostrar</label>
+        <select id="filtro">
+          <option value="pendientes">Pendientes de validación</option>
+          <option value="porAsignar">Validadas por asignar</option>
+          <option value="asignadas">Asignadas y en gestión</option>
+          <option value="rechazadas">Rechazadas</option>
+          <option value="todas">Todas</option>
+        </select></div>
+    </div>
+    <div id="lista"></div>
+    <div id="aviso" aria-live="polite"></div>
+    <section id="detalle" class="card" hidden></section>
+  </main>
+  <script type="module" src="js/pages/analista.js"></script>
+</body>
+</html>

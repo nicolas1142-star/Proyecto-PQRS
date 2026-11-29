@@ -1,0 +1,19 @@
+/* Paleta del acta: blanco, azul oscuro y negro */
+:root {
+  --color-primario: #0b2a52;
+  --color-primario-2: #123d75;
+  --color-texto: #0f172a;
+  --color-fondo: #f3f5f9;
+  --color-borde: #cdd5e1;
+  --color-error: #b91c1c;
+  --color-ok: #047857;
+  --color-aviso: #b45309;
+  --radio: 8px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--color-texto); background: var(--color-fondo); line-height: 1.5; }
+.container { max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+.container-ancho { max-width: 1040px; }
+h1 { font-size: 1.6rem; color: var(--color-primario); }
+h2, h3 { color: var(--color-primario); }
+a { color: var(--color-primario-2); }

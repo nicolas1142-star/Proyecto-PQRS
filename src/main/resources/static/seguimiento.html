@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <link rel="stylesheet" href="assets/css/panel.css">
+  <title>Seguimiento de solicitudes</title>
+</head>
+<body>
+  <nav id="barra-sesion" class="barra"></nav>
+  <main class="container container-ancho">
+    <h1>Seguimiento de solicitudes</h1>
+    <p class="panel-ayuda">Vista de solo lectura de todas las solicitudes.</p>
+    <div class="controles">
+      <div><label for="filtro">Estado</label><select id="filtro"><option value="">Todos</option></select></div>
+    </div>
+    <div id="lista"></div>
+    <section id="detalle" class="card" hidden></section>
+  </main>
+  <script type="module" src="js/pages/seguimiento.js"></script>
+</body>
+</html>

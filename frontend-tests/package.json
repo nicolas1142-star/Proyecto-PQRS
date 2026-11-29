@@ -1,0 +1,8 @@
+{
+  "name": "pqrs-frontend-tests",
+  "private": true,
+  "type": "module",
+  "description": "Pruebas de las pantallas contra una API simulada (jsdom). No necesitan servidor ni base de datos.",
+  "scripts": { "test": "node --test" },
+  "devDependencies": { "jsdom": "^26.1.0" }
+}

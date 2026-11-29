@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <link rel="stylesheet" href="assets/css/panel.css">
+  <title>Panel del supervisor</title>
+</head>
+<body>
+  <nav id="barra-sesion" class="barra"></nav>
+  <main class="container container-ancho">
+    <h1>Panel del supervisor</h1>
+    <div class="acciones no-imprimir">
+      <a class="btn btn-secundario" href="seguimiento.html">Ver todas las solicitudes</a>
+      <a class="btn btn-secundario" href="reportes.html">Reportes</a>
+    </div>
+    <section aria-labelledby="t-resumen"><h2 id="t-resumen">Resumen</h2><div id="tarjetas" class="tarjetas"></div></section>
+    <section class="barras" id="barras"></section>
+    <section aria-labelledby="t-alertas">
+      <h2 id="t-alertas">Alertas de vencimiento</h2>
+      <div class="controles">
+        <div><label><input type="checkbox" id="solo-abiertas" checked> Solo casos aún abiertos</label></div>
+        <button type="button" id="recalcular" class="btn-secundario">Revisar vencimientos ahora</button>
+      </div>
+      <div id="aviso" aria-live="polite"></div>
+      <div id="alertas"></div>
+    </section>
+  </main>
+  <script type="module" src="js/pages/supervisor.js"></script>
+</body>
+</html>

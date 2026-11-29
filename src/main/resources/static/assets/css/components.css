@@ -1,0 +1,23 @@
+form { display: flex; flex-direction: column; gap: .4rem; background: #fff; padding: 1.25rem; border-radius: var(--radio); border: 1px solid var(--color-borde); }
+label { font-weight: 600; margin-top: .5rem; }
+label.check { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; }
+label.check input { margin-top: .3rem; flex: none; }
+input, select, textarea { padding: .6rem; border: 1px solid var(--color-borde); border-radius: var(--radio); font: inherit; background: #fff; color: var(--color-texto); }
+input:focus, select:focus, textarea:focus, button:focus-visible, a:focus-visible { outline: 3px solid #93b4e6; outline-offset: 1px; }
+button, .btn { display: inline-block; margin-top: 1rem; padding: .7rem 1.2rem; background: var(--color-primario); color: #fff; border: 0; border-radius: var(--radio); font: inherit; text-decoration: none; cursor: pointer; }
+button:hover, .btn:hover { background: var(--color-primario-2); }
+button:disabled { opacity: .55; cursor: not-allowed; }
+.btn-secundario { background: #fff; color: var(--color-primario); border: 1px solid var(--color-primario); }
+.btn-secundario:hover { background: #eef3fb; }
+.btn-peligro { background: #fff; color: var(--color-error); border: 1px solid var(--color-error); }
+.btn-peligro:hover { background: #fdecec; }
+.acciones { display: flex; gap: .75rem; flex-wrap: wrap; }
+.card { background: #fff; padding: 1.25rem; border-radius: var(--radio); border: 1px solid var(--color-borde); margin-top: 1rem; }
+.alert-error, .error { color: var(--color-error); font-size: .9rem; }
+.alert { padding: .75rem; border-radius: var(--radio); margin-top: 1rem; }
+.alert-error { background: #fee2e2; }
+.alert-ok { background: #d1fae5; color: #065f46; }
+.radicado-num { font-size: 1.6rem; font-weight: 700; letter-spacing: .05em; }
+.respuesta { background: var(--color-fondo); padding: .75rem; border-radius: var(--radio); white-space: pre-wrap; }
+.vacio { color: #64748b; font-style: italic; }
+[hidden] { display: none !important; }
