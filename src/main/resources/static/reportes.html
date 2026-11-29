@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <link rel="stylesheet" href="assets/css/panel.css">
+  <title>Reportes</title>
+</head>
+<body>
+  <nav id="barra-sesion" class="barra"></nav>
+  <main class="container container-ancho">
+    <h1>Reportes de PQRS</h1>
+    <form id="form-reporte" class="no-imprimir">
+      <div class="controles">
+        <div><label for="f-desde">Desde</label><input id="f-desde" type="date"></div>
+        <div><label for="f-hasta">Hasta</label><input id="f-hasta" type="date"></div>
+        <div><label for="f-estado">Estado</label><select id="f-estado"><option value="">Todos</option></select></div>
+        <div><label for="f-tipo">Tipo</label><select id="f-tipo"><option value="">Todos</option></select></div>
+        <div><label for="f-area">Área</label><select id="f-area"><option value="">Todas</option></select></div>
+        <div><label for="f-responsable">Responsable</label><select id="f-responsable"><option value="">Todos</option></select></div>
+        <button type="submit">Generar</button>
+      </div>
+    </form>
+    <div id="aviso" aria-live="polite"></div>
+    <div id="acciones-reporte" class="acciones no-imprimir" hidden>
+      <a id="descargar-xlsx" class="btn" href="#">Descargar Excel (.xlsx)</a>
+      <a id="descargar" class="btn btn-secundario" href="#">Descargar CSV</a>
+      <button type="button" id="imprimir" class="btn-secundario">Imprimir / Guardar como PDF</button>
+    </div>
+    <p id="resumen"></p>
+    <div id="tabla"></div>
+  </main>
+  <script type="module" src="js/pages/reportes.js"></script>
+</body>
+</html>

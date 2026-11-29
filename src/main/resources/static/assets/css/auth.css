@@ -1,0 +1,23 @@
+.barra { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: .75rem 1rem; background: var(--color-primario); color: #fff; }
+.barra a, .barra .btn-link { color: #fff; }
+.barra-der { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.btn-link { margin: 0; padding: 0; background: none; border: 0; color: var(--color-primario-2); text-decoration: underline; cursor: pointer; font: inherit; }
+.btn-link:hover { background: none; }
+.tabla-wrap { overflow-x: auto; margin-top: .5rem; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: .6rem; border-bottom: 1px solid var(--color-borde); text-align: left; font-size: .92rem; vertical-align: top; }
+th { background: #e8eef8; color: var(--color-primario); }
+.fila-click { cursor: pointer; }
+.fila-click:hover, .fila-click:focus { background: #eef3fb; outline: none; }
+.badge { display: inline-block; padding: .1rem .6rem; border-radius: 999px; background: #e5e7eb; font-size: .8rem; white-space: nowrap; }
+.badge-RADICADA { background: #e5e7eb; }
+.badge-ASIGNADA { background: #dbeafe; }
+.badge-EN_GESTION { background: #fef3c7; }
+.badge-RESPONDIDA { background: #d1fae5; }
+.badge-CERRADA { background: #0b2a52; color: #fff; }
+.badge-RECHAZADA { background: #fee2e2; color: #991b1b; }
+.sem-ok { background: #d1fae5; color: #065f46; }
+.sem-warn { background: #fef3c7; color: #92400e; }
+.sem-bad { background: #fee2e2; color: #991b1b; font-weight: 600; }
+.exito { color: var(--color-ok); }
+.btn-chico { margin: 0; padding: .3rem .7rem; font-size: .85rem; }

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <link rel="stylesheet" href="assets/css/panel.css">
+  <title>Panel de administración</title>
+</head>
+<body>
+  <nav id="barra-sesion" class="barra"></nav>
+  <main class="container container-ancho">
+    <h1>Panel de administración</h1>
+    <div class="acciones no-imprimir">
+      <a class="btn btn-secundario" href="seguimiento.html">Ver solicitudes</a>
+      <a class="btn btn-secundario" href="supervisor.html">Alertas y resumen</a>
+      <a class="btn btn-secundario" href="reportes.html">Reportes</a>
+    </div>
+    <div id="tabs" class="tabs" role="tablist"></div>
+    <div id="aviso" aria-live="polite"></div>
+    <section id="contenido" class="card"></section>
+  </main>
+  <script type="module" src="js/pages/admin.js"></script>
+</body>
+</html>

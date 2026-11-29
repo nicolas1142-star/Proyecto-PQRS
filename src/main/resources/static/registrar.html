@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <title>Registrar PQRS</title>
+</head>
+<body>
+  <nav id="barra-sesion" class="barra"></nav>
+  <main class="container">
+    <h1>Registrar una solicitud</h1>
+    <p>No necesitas iniciar sesión. Al terminar recibirás un número de radicado para consultar el estado.</p>
+    <form id="form-registro" novalidate>
+      <label for="tipo">Tipo de solicitud</label>
+      <select id="tipo" name="tipo" required>
+        <option value="">Selecciona…</option>
+        <option>Petición</option><option>Queja</option><option>Reclamo</option><option>Sugerencia</option>
+      </select>
+      <span class="error" data-error="tipo"></span>
+
+      <label for="nombre">Nombre completo</label>
+      <input id="nombre" name="nombre" autocomplete="name" required>
+      <span class="error" data-error="nombre"></span>
+
+      <label for="email">Correo electrónico</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <span class="error" data-error="email"></span>
+
+      <label for="descripcion">Descripción</label>
+      <textarea id="descripcion" name="descripcion" rows="5" required></textarea>
+      <span class="error" data-error="descripcion"></span>
+
+      <label for="evidencia">Evidencia (obligatoria, de 1 a 3 archivos de máx. 5 MB: JPG, PNG o PDF)</label>
+      <input id="evidencia" name="evidencia" type="file" accept=".jpg,.jpeg,.png,.pdf" multiple required>
+      <span class="error" data-error="evidencia"></span>
+
+      <!-- TEXTO LEGAL: debe ser revisado y aprobado por la entidad (política de tratamiento de datos personales). -->
+      <label class="check" for="autorizacion">
+        <input id="autorizacion" name="autorizacion" type="checkbox" required>
+        <span>Autorizo el tratamiento de mis datos personales para gestionar esta solicitud, conforme a la política de tratamiento de datos de la entidad.</span>
+      </label>
+      <span class="error" data-error="autorizacion"></span>
+
+      <span class="error" data-error="general" role="alert"></span>
+      <button type="submit">Enviar solicitud</button>
+    </form>
+    <section id="exito" class="card" hidden>
+      <h2 class="exito">¡Solicitud registrada!</h2>
+      <p>Tu número de radicado es:</p>
+      <p class="radicado-num"></p>
+      <p>Guárdalo: lo necesitas para consultar el estado de tu solicitud.</p>
+      <div class="acciones">
+        <a class="btn" href="consultar.html">Consultar estado</a>
+        <a class="btn btn-secundario" href="registrar.html">Registrar otra</a>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="js/pages/registrar.js"></script>
+</body>
+</html>
